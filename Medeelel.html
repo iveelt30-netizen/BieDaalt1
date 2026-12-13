@@ -1,0 +1,107 @@
+
+<html>
+<head>
+    <style>
+        .layout {
+            display: grid;
+            grid-template-areas: "nav header header header" "sidebar hero hero hero" "sidebar card1 card2 card3" "footer footer footer footer";
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: 60px 140px 120px 60px;
+            gap: 10px;
+        }
+
+        .layout div {
+            text-align: center;
+            border: 1px solid black;
+            display: flex;
+        }
+
+        .nav {
+            grid-area: nav;
+            background-color: #0992C2;
+;
+        }
+
+        .header {
+            grid-area: header;
+            background-color: #0992C2;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background-color:#D9EAFD;
+            background-image: url(https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/5d472805-e54e-4e23-938f-be92ca654773/compose?format=webp&width=2560);
+            background-size: cover;
+            background-repeat: no-repeat;
+            
+
+        }
+
+        .hero {
+            grid-area: hero;
+            background-color: #0AC4E0;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+
+        .card1 {
+            grid-area: card1;
+            background-color:#D9EAFD;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card2 {
+            grid-area: card2;
+            background-color:#D9EAFD;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .card3 {
+            grid-area: card3;
+            background-color:#D9EAFD;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color:#F6E7BC;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="layout">
+        <div class="nav">
+            <a href="BiDaalt.html">Бие даалт</a>
+            <a href="Duruude.html">Дүрүүд</a>
+            <a href="Duu oruulagchuud.html">Дуу оруулагчид</a>
+        </div>
+        <div class="header">Moana: Киноны тухай</div>
+        <div class="sidebar"></div>
+        <div class="hero">    Моана нь 2016 онд Walt Disney Animation Studios-ийнбүтээсэн Америкийн компьютер анимейшнт хүүхэлдэйн кино юм. Кино нь Номхон далайн Полинезийн ард түмний соёл,домог зүйгээс сэдэвлэсэн бөгөөд далайгаар аялах дуртай Моана хэмээх охины адал явдлыг өгүүлдэг.</div>
+        <div class="card1">Моана хүүхэлдэйн кино 2016 онд бүтээгдэж, 11-р сарын 23-нд АНУ-д анх нээлтээ хийсэн.</div>
+        <div class="card2">Walt Disney Animation Studios уг киног бүтээж, Walt Disney Pictures дэлхий даяар түгээсэн.</div>
+        <div class="card3">Киноны хөгжмийг Lin-Manuel Miranda, Opetaia Foaʻi болон Mark Mancina нар хамтран бүтээсэн. How Far I'll Go дуу нь алдартай бүтээлүүдийн нэг юм.</div>
+        <div class="footer">Moana (2016) : Зориг, нөхөрлөл, гэр бүл болон өөрийн замаа олох тухай Диснейн бүтээл.</div>
+    </div>
+
+</body>
+</html>

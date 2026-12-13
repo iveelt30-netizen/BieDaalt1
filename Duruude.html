@@ -1,0 +1,107 @@
+
+<html>
+<head>
+    <style>
+        .layout {
+            display: grid;
+            grid-template-areas: "nav header header header" "sidebar hero hero hero" "sidebar card1 card2 card3" "footer footer footer footer";
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: 60px 140px 120px 60px;
+            gap: 10px;
+        }
+
+        .layout div {
+            text-align: center;
+            border: 1px solid black;
+            display: flex;
+        }
+
+        .nav {
+            grid-area: nav;
+            background-color: #0992C2;
+;
+        }
+
+        .header {
+            grid-area: header;
+            background-color: #0992C2;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background-color:#D9EAFD;
+            background-image: url(https://heroichollywood.com/wp-content/uploads/2016/07/Moana-banner.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            
+
+        }
+
+        .hero {
+            grid-area: hero;
+            background-color: #0AC4E0;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+
+        .card1 {
+            grid-area: card1;
+            background-color:#D9EAFD;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card2 {
+            grid-area: card2;
+            background-color:#D9EAFD;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .card3 {
+            grid-area: card3;
+            background-color:#D9EAFD;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color:#F6E7BC;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="layout">
+        <div class="nav">
+            <a href="BiDaalt.html">Бие даалт</a>
+            <a href="Duruude.html">Дүрүүд</a>
+            <a href="Duu oruulagchuud.html">Дуу оруулагчид</a>
+        </div>
+        <div class="header">Moana: Гол дүрүүд</div>
+        <div class="sidebar"></div>
+        <div class="hero">Моана хүүхэлдэйн кинонд олон сонирхолтой дүр гардаг. Дүр бүр өөрийн гэсэн зан чанар, зорилго, түүхтэй. Тэдний хамтын аялал нь нөхөрлөл, зориг, итгэл найдварын үнэ цэнийг харуулдаг.</div>
+        <div class="card1">Моана: Мотунуи арлын удирдагчийн охин бөгөөд далайд аялах хүсэл мөрөөдөлтэй, зоригтой, шийдэмгий охин юм. Тэрээр ард түмнээ аврахын тулд аюултай аялалд гардаг.</div>
+        <div class="card2">Мауи: Олон зуун жилийн турш амьдарсан хагас бурхан. Тэрээр ид шидийн дэгээний тусламжтайгаар янз бүрийн амьтны дүрд хувирч чаддаг. Моанатай хамт аялдаг.</div>
+        <div class="card3">Тала: Моанагийн эмээ бөгөөд далай, өвөг дээдсийнхээ уламжлалыг хайрладаг. Тэрээр Моанагийн мөрөөдлийг дэмжиж, аялалд нь урам зориг өгдөг.</div>
+        <div class="footer">Моана киноны гол дүрүүд</div>
+    </div>
+
+</body>
+</html>

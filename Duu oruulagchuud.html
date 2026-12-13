@@ -1,0 +1,110 @@
+
+<html>
+<head>
+    <style>
+        .layout {
+            display: grid;
+            grid-template-areas: "nav header header header" "sidebar hero hero hero" "sidebar card1 card2 card3" "footer footer footer footer";
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: 60px 140px 120px 60px;
+            gap: 10px;
+        }
+
+        .layout div {
+            text-align: center;
+            border: 1px solid black;
+            display: flex;
+        }
+
+        .nav {
+            grid-area: nav;
+            background-color: #0992C2;
+;
+        }
+
+        .header {
+            grid-area: header;
+            background-color: #0992C2;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background-color:#D9EAFD;
+            background-image: url(https://lovelace-media.imgix.net/getty/623257884.jpg);
+                        background-size: cover;
+            background-repeat: no-repeat;
+            
+
+        }
+
+        .hero {
+            grid-area: hero;
+            background-color: #0AC4E0;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            
+
+        }
+
+        .card1 {
+            grid-area: card1;
+            background-color:#D9EAFD;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .card2 {
+            grid-area: card2;
+            background-color:#D9EAFD;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .card3 {
+            grid-area: card3;
+            background-color:#D9EAFD;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color:#F6E7BC;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="layout">
+        <div class="nav">
+            <a href="BiDaalt.html">Бие даалт</a>
+            <a href="Medeelel.html">Мэдээлэл</a>
+            <a href="Duruude.html">Дүрүүд</a>
+        </div>
+        <div class="header">Moana: Дуу оруулагчид</div>
+        <div class="sidebar"></div>
+        <div class="hero">Моана хүүхэлдэйн киноны дүрүүдэд алдартай жүжигчид дуу оруулсан байдаг. Тэд дүрүүдийн зан чанар, сэтгэл хөдлөл, түүхийг дуу хоолойгоороо илэрхийлж, киног илүү сонирхолтой, амьд болгосон юм.</div>
+        <div class="card1">Auliʻi Cravalho: Моанагийн дүрд дуу оруулсан Америкийн жүжигчин, дуучин юм. Тэрээр энэ киногоороо олонд танигдсан.</div>
+        <div class="card2">Dwayne Johnson: Мауигийн дүрд дуу оруулсан Америкийн жүжигчин, бөх байсан алдартай хүн юм. Тэрээр Мауигийн хөгжилтэй, өөртөө итгэлтэй занг илэрхийлсэн</div>
+        <div class="card3">Rachel House: Тала эмээгийн дүрд дуу оруулсан Шинэ Зеландын жүжигчин юм. Тэрээр Моанагийн эмээгийн халамжтай, ухаалаг зан чанарыг илэрхийлсэн.</div>
+        <div class="footer">Дуу оруулагчид нь дүрүүдийг амьд мэт мэдрүүлэхэд чухал үүрэг гүйцэтгэсэн.</div>
+    </div>
+
+</body>
+</html>

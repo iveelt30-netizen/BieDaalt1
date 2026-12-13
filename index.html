@@ -1,0 +1,110 @@
+
+<html>
+<head>
+    <style>
+        .layout {
+            display: grid;
+            grid-template-areas: "nav header header header" "sidebar hero hero hero" "sidebar card1 card2 card3" "footer footer footer footer";
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: 60px 140px 120px 60px;
+            gap: 10px;
+        }
+
+        .layout div {
+            text-align: center;
+            border: 1px solid black;
+            display: flex;
+        }
+
+        .nav {
+            grid-area: nav;
+            background-color: #0992C2;
+        }
+
+        .header {
+            grid-area: header;
+            background-color: #0992C2;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background-color:#D9EAFD;
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCSYcds-WXr_s4QogyhhHmk_r-6lRs8MTRmvRsLcXxPI-k3fXEk8FQrujP&s=10);
+            background-size: cover;
+            background-repeat: no-repeat;
+
+        }
+
+        .hero {
+            grid-area: hero;
+            background-color: #0AC4E0;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            
+
+        }
+
+        .card1 {
+            grid-area: card1;
+            background-color:#D9EAFD;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .card2 {
+            grid-area: card2;
+            background-color:#D9EAFD;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+
+        }
+
+        .card3 {
+            grid-area: card3;
+            background-color:#D9EAFD;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color:#F6E7BC;
+                        display:flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="layout">
+        <div class="nav">
+            <a href="Medeelel.html">Мэдээлэл</a>
+            <a href="Duruude.html"> Дүрүүд</a>
+            <a href="Duu oruulagchuud.html"> Дуу оруулагчид</a>
+        </div>
+        <div class="header">Moana</div>
+        <div class="sidebar"></div>
+        <div class="hero">Хагас бурхан Мауи дарь эх Те Фитигийн зүрхийг хулгайлснаар ертөнцөд хараал нүүрлэжээ. Мянган жилийн дараа Моана төрөлх арлаа аврахын тулд зүрхийг буцаан тавихаар далайд гарна. Тэрээр Мауиг олж, шидэт дэгээг нь эргүүлэн аваад далайн эрдэмд суралцдаг. Галт мангас Те Катай тулалдах үед дэгээ нь цуурч, Мауи түүнийг орхин одно. Эмээгийнхээ сүнснээс урам авсан Моана буцаж очоод Те Ка бол хилэгнэсэн Те Фити өөрөө болохыг ухаардаг. Эцэст нь Моана зүрхийг нь буцаан хийснээр хараал тайлагдаж, ард түмэн нь дахин далайчид болдог.</div>
+        <div class="card1"> Walt Disney Animation Studios бүтээж, Walt Disney Pictures түгээсэн.</div>
+        <div class="card2"> 2016 оны 11-р сарын 23-нд АНУ-д нээлтээ хийсэн.</div>
+        <div class="card3">Адал явдалт, инээдмийн, хөгжимт, уран зөгнөлт хүүхэлдэйн кино.</div>
+        <div class="footer">Moana (2016): Далайн адал явдал, нөхөрлөл, зориг тэвчээр болон өөрийгөө танин мэдэх тухай өгүүлэх Диснейн бүтээл.</div>
+    </div>
+
+</body>
+</html>
